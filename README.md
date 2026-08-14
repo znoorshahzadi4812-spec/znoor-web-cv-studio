@@ -1,1 +1,0 @@
-# znoor-web-cv-studio
